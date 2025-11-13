@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Informações</title>
+    <link rel="icon" type="image/png" href="https://www.posgraduacaocastelobranco.com.br/assets/CasteloBranco/img/ucb-logo-share.jpg">
+    <style>
+        :root {
+            --cor-principal: #d40000;
+            --cor-secundaria: #004080;
+            --fundo: #f0f4ff;
+            --branco: #fff;
+            --borda: #dcdcdc;
+            --sombra: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--fundo);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: var(--branco);
+            border: 2px solid var(--cor-secundaria);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px var(--sombra);
+            max-width: 900px;
+            width: 100%;
+            padding: 40px 30px;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .logo img {
+            max-width: 160px;
+        }
+
+        h1 {
+            color: var(--cor-principal);
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: var(--cor-secundaria);
+            margin-top: 25px;
+            font-size: 1.2rem;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: var(--cor-secundaria);
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid var(--borda);
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--cor-principal);
+            outline: none;
+            box-shadow: 0 0 4px rgba(212, 0, 0, 0.3);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button[type="submit"] {
+            margin-top: 25px;
+            background-color: var(--cor-principal);
+            color: var(--branco);
+            border: none;
+            border-radius: 8px;
+            padding: 12px 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #a30000;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #333;
+        }
+
+        footer a {
+            color: var(--cor-principal);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <img src="https://www.posgraduacaocastelobranco.com.br/assets/CasteloBranco/img/ucb-logo-share.jpg" alt="Logo UCB">
+    </div>
+
+    <h1>Formulário de Informações</h1>
+
+    <form action="form.php" method="post">
+        <h2>Informações Gerais</h2>
+        <label>Área de Atuação:</label>
+        <input type="text" name="aa" required>
+
+        <label>Data:</label>
+        <input type="text" name="data" required>
+
+        <label>Horário:</label>
+        <input type="text" name="horario" required>
+
+        <label>Professor(a):</label>
+        <input type="text" name="professor" required>
+
+        <label>Assistido(a):</label>
+        <input type="text" name="assistido" required>
+
+        <label>Representante:</label>
+        <input type="text" name="rep" required>
+
+        <h2>Dados Pessoais</h2>
+        <label>Nacionalidade:</label>
+        <input type="text" name="nacionalidade" required>
+
+        <label>Estado Civil:</label>
+        <input type="text" name="ec" required>
+
+        <label>Profissão:</label>
+        <input type="text" name="profissao" required>
+
+        <label>Filiação:</label>
+        <input type="text" name="filiacao" required>
+
+        <label>Endereço:</label>
+        <input type="text" name="endereco" required>
+
+        <label>CPF:</label>
+        <input type="text" name="cpf" required>
+
+        <label>RG:</label>
+        <input type="text" name="rg" required>
+
+        <label>Órgão Expedidor:</label>
+        <input type="text" name="oe" required>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <label>Telefone:</label>
+        <input type="text" name="tel" required>
+
+        <h2>Informações do Aluno</h2>
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <label>Matrícula:</label>
+        <input type="text" name="matricula" required>
+
+        <label>Período:</label>
+        <input type="text" name="periodo" required>
+
+        <label>Descrição do caso:</label>
+        <textarea name="resumo" required></textarea>
+
+        <button type="submit">Gerar PDF</button>
+    </form>
+</div>
+
+<footer>
+    <p>Feito por <a href="https://api.whatsapp.com/send?phone=5521981681275" target="_blank">Antônio Victor</a></p>
+</footer>
+
+</body>
+</html>

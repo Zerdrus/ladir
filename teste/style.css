@@ -1,0 +1,101 @@
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f7f8fa;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0b2c61, #7b0a0a);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 80px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            margin-left: 15px;
+            font-size: 26px;
+            vertical-align: middle;
+            letter-spacing: 1px;
+        }
+
+        main {
+            width: 80%;
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            padding: 30px 40px;
+        }
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+table th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+table td {
+    background: #f9fafb;
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+}
+table tr:hover td {
+    background-color: #eef2ff;
+}
+
+/* Botões */
+button, .btn {
+    background-color: #1e40af;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover, .btn:hover {
+    background-color: #2563eb;
+}
+
+/* Links */
+a {
+    color: #1e40af;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Campos e formulários */
+input[type=text], input[type=url], textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Mensagens */
+.msg-sucesso {
+    color: #0c7a0c;
+    font-weight: bold;
+}
+.msg-erro {
+    color: #b91c1c;
+    font-weight: bold;
+}
